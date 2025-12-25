@@ -1,11 +1,11 @@
 
 'use client';
 import { useEffect, useState } from 'react';
-import { useRouter } from 'next/navigation';
+import { useRouter, useParams } from 'next/navigation';
 import { useUsers } from '../../usersContext';
 
-export default function UserDetail({ params }) {
-  const { id } = params;
+export default function UserDetail() {
+  const { id } = useParams();
   const router = useRouter();
   const { users, updateUser, deleteUser } = useUsers();
   const [user, setUser] = useState(null);

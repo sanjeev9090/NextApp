@@ -2,7 +2,7 @@
 import './globals.css';
 import { UsersProvider } from './usersContext';
 
-export const metadata = { title: 'User CRUD App' };
+export const metadata = { title: 'User CRUD App' }
 
 export default function RootLayout({ children }) {
   return (
